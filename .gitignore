@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Large / regenerable artefacts
+data/raw/images/
+checkpoints/
+artifacts/
+runs/**/events.out.tfevents.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+data/annotations/auto_labels_cache.jsonl
