@@ -1,0 +1,485 @@
+2026-12-04 11:47:45,019 INFO resuming with 0 images already in manifest
+2026-12-04 11:47:48,747 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 11:47:49,830 INFO [1/170] File:RS 42471-12 PCB 02.jpg
+2026-12-04 11:47:50,885 INFO [2/170] File:RS 42471-12 PCB solder side.jpg
+2026-12-04 11:47:51,987 INFO [3/170] File:RS 42471-12 PCB.jpg
+2026-12-04 11:47:53,295 INFO [4/170] File:Printed Circuit Board 9990.jpg
+2026-12-04 11:47:54,963 INFO [5/170] File:Printed Circuit Board 2.jpg
+2026-12-04 11:47:56,243 INFO [6/170] File:SEG DVD 430 - Printed circuit board-4276.jpg
+2026-12-04 11:47:57,614 INFO [7/170] File:Medion MD8910 - main printed circuit board-8002.jpg
+2026-12-04 11:47:59,074 INFO [8/170] File:Circuit board after manual etching.jpg
+2026-12-04 11:48:00,319 INFO [9/170] File:Aurora 2ch mixer board arrived (2009-07-28 11.20.55 by c-g.).jpg
+2026-12-04 11:48:02,026 INFO [10/170] File:Circuit board with protective layer ready for etching.jpg
+2026-12-04 11:48:10,695 INFO [11/170] File:Main printed circuit board of a Hanshow Nebular Pro 437Q-N.jpg
+2026-12-04 11:48:11,377 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Clatronic_KHF_461_-_sender%2C_printed_circuit_board-2321.jpg/1280px-Clatronic_KHF_461_-_sender%2C_printed_circuit_board-2321.jpg
+2026-12-04 11:48:11,624 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Printed_Circuit_Boards_in_a_sheet.jpg/1280px-Printed_Circuit_Boards_in_a_sheet.jpg
+2026-12-04 11:48:11,849 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/DOV-1X_-_printed_circuit_board-9784.jpg/1280px-DOV-1X_-_printed_circuit_board-9784.jpg
+2026-12-04 11:48:12,066 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tactile_switches_on_a_printed_circuit_board-9705.jpg/1280px-Tactile_switches_on_a_printed_circuit_board-9705.jpg
+2026-12-04 11:48:13,982 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Back_of_the_main_printed_circuit_board_of_a_Hanshow_Nebular_Pro_437Q-N.jpg/1280px-Back_of_the_main_printed_circuit_board_of_a_Hanshow_Nebular_Pro_437Q-N.jpg
+2026-12-04 11:48:14,142 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tactile_switches_on_a_printed_circuit_board-9708.jpg/1280px-Tactile_switches_on_a_printed_circuit_board-9708.jpg
+2026-12-04 11:48:14,370 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Printed_circuit_board_with_256k_memories_in_DIGITAL_Equipments_GPX2_mini_computer_on_the_component_side.jpg/1280px-Printed_circuit_board_with_256k_memories_in_DIGITAL_Equipments_GPX2_mini_computer_on_the_component_side.jpg
+2026-12-04 11:48:14,560 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Nokia_X3-00_-_printed_circuit_board-3885.jpg/1280px-Nokia_X3-00_-_printed_circuit_board-3885.jpg
+2026-12-04 11:48:14,748 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arvin_Eight_Transistor_64R38_Radio_printed_circuit_board.jpg/1280px-Arvin_Eight_Transistor_64R38_Radio_printed_circuit_board.jpg
+2026-12-04 11:48:14,919 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cross_section_of_printed_circuit_board_%2825140841400%29.jpg/1280px-Cross_section_of_printed_circuit_board_%2825140841400%29.jpg
+2026-12-04 11:48:15,082 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Nokia_101_-_printed_circuit_board-1143.jpg/1280px-Nokia_101_-_printed_circuit_board-1143.jpg
+2026-12-04 11:48:15,256 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/LC-P_computer_keyboard_-_IC_encapsulated_on_printed_circuit_board-3464.jpg/1280px-LC-P_computer_keyboard_-_IC_encapsulated_on_printed_circuit_board-3464.jpg
+2026-12-04 11:48:15,465 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Samsung_SGH-D900i_-_main_printed_circuit_board-8855.jpg/1280px-Samsung_SGH-D900i_-_main_printed_circuit_board-8855.jpg
+2026-12-04 11:48:15,641 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Nokia_X2-02_-_printed_circuit_board-1141.jpg/1280px-Nokia_X2-02_-_printed_circuit_board-1141.jpg
+2026-12-04 11:48:15,808 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Etched_circuit_board_after_cleaning.jpg/1280px-Etched_circuit_board_after_cleaning.jpg
+2026-12-04 11:48:16,059 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/LC-P_computer_keyboard_-_status_LEDs_on_printed_circuit_board-3463.jpg/1280px-LC-P_computer_keyboard_-_status_LEDs_on_printed_circuit_board-3463.jpg
+2026-12-04 11:48:16,306 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Nokia_101_-_display%2C_keyboard_side_of_printed_circuit_board-1144.jpg/1280px-Nokia_101_-_display%2C_keyboard_side_of_printed_circuit_board-1144.jpg
+2026-12-04 11:48:16,629 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Circuit_board%2C_2%2C_Esbjerg.jpg/1280px-Circuit_board%2C_2%2C_Esbjerg.jpg
+2026-12-04 11:48:16,936 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Battery_and_printed_circuit_board_of_a_Hanshow_Nebular_Pro_154Q-N.jpg/1280px-Battery_and_printed_circuit_board_of_a_Hanshow_Nebular_Pro_154Q-N.jpg
+2026-12-04 11:48:17,135 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Circuit_board%2C_1%2C_Esbjerg.jpg/1280px-Circuit_board%2C_1%2C_Esbjerg.jpg
+2026-12-04 11:48:18,760 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Main_printed_circuit_board_of_a_troniTAG_2.13_ESL_BWR_C21ZB.jpg/1280px-Main_printed_circuit_board_of_a_troniTAG_2.13_ESL_BWR_C21ZB.jpg
+2026-12-04 11:48:18,897 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Back_of_the_main_printed_circuit_board_of_a_troniTAG_2.13_ESL_BWR_C21ZB.jpg/1280px-Back_of_the_main_printed_circuit_board_of_a_troniTAG_2.13_ESL_BWR_C21ZB.jpg
+2026-12-04 11:48:19,134 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Samsung_SGH-D900i_-_main_printed_circuit_board-8856.jpg/1280px-Samsung_SGH-D900i_-_main_printed_circuit_board-8856.jpg
+2026-12-04 11:48:19,306 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Electronic_circuit_board.jpg/1280px-Electronic_circuit_board.jpg
+2026-12-04 11:48:20,812 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Circuit_board_of_a_Samsung_hard_disk_MP0402H.jpg/1280px-Circuit_board_of_a_Samsung_hard_disk_MP0402H.jpg
+2026-12-04 11:48:21,020 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Circuit_Board_%28260854457%29.jpeg/1280px-Circuit_Board_%28260854457%29.jpeg
+2026-12-04 11:48:21,167 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Circuit_board_2.jpg/1280px-Circuit_board_2.jpg
+2026-12-04 11:48:21,336 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/LYAPUNOV-1_circuit_board.jpg/1280px-LYAPUNOV-1_circuit_board.jpg
+2026-12-04 11:48:21,498 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/LH0021CK_1.0_Amp_power_operational_amplifier_mounted_on_a_printed_circuit_board_01.jpg/1280px-LH0021CK_1.0_Amp_power_operational_amplifier_mounted_on_a_printed_circuit_board_01.jpg
+2026-12-04 11:48:21,660 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/LH0021CK_1.0_Amp_power_operational_amplifier_mounted_on_a_printed_circuit_board_02.jpg/1280px-LH0021CK_1.0_Amp_power_operational_amplifier_mounted_on_a_printed_circuit_board_02.jpg
+2026-12-04 11:48:21,823 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Circuit_board_%289354056039%29.jpg/1280px-Circuit_board_%289354056039%29.jpg
+2026-12-04 11:48:21,964 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/LH0021CK_1.0_Amp_power_operational_amplifier_mounted_on_a_printed_circuit_board_03.jpg/1280px-LH0021CK_1.0_Amp_power_operational_amplifier_mounted_on_a_printed_circuit_board_03.jpg
+2026-12-04 11:48:22,155 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Circuit-playground-sideview.jpg/1280px-Circuit-playground-sideview.jpg
+2026-12-04 11:48:22,313 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Printed_circuit_board_of_Vaptio_Cosmo_2_electronic_cigarette.jpg/1280px-Printed_circuit_board_of_Vaptio_Cosmo_2_electronic_cigarette.jpg
+2026-12-04 11:48:22,497 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Circuit_Board_closeup_%286901691863%29.jpg/1280px-Circuit_Board_closeup_%286901691863%29.jpg
+2026-12-04 11:48:22,693 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Nikon_D70s_circuit_board.jpg/1280px-Nikon_D70s_circuit_board.jpg
+2026-12-04 11:48:22,842 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Circuit_Board_closeup_%286901771187%29.jpg/1280px-Circuit_Board_closeup_%286901771187%29.jpg
+2026-12-04 11:48:23,022 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/DOV-1X_-_printed_circuit_board-9785.jpg/1280px-DOV-1X_-_printed_circuit_board-9785.jpg
+2026-12-04 11:48:23,221 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Caviar_2340_Hard_Drive_Circuit_Board_Side_1.jpg/1280px-Caviar_2340_Hard_Drive_Circuit_Board_Side_1.jpg
+2026-12-04 11:48:23,378 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Caviar_2340_Hard_Drive_Circuit_Board_Side_2.jpg/1280px-Caviar_2340_Hard_Drive_Circuit_Board_Side_2.jpg
+2026-12-04 11:48:23,539 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Electrolytic_capacitors_mounted_on_a_circuit_board.jpg/1280px-Electrolytic_capacitors_mounted_on_a_circuit_board.jpg
+2026-12-04 11:48:23,722 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/White_Printed_Circuit_Board_and_Components.JPG/1280px-White_Printed_Circuit_Board_and_Components.JPG
+2026-12-04 11:48:23,866 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Circuit_Board_closeup_%286901695633%29.jpg/1280px-Circuit_Board_closeup_%286901695633%29.jpg
+2026-12-04 11:48:24,023 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nokia_X3-00_-_detail_of_the_printed_circuit_board-3276.jpg/1280px-Nokia_X3-00_-_detail_of_the_printed_circuit_board-3276.jpg
+2026-12-04 11:48:24,184 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Computer_Circuit_Board_MOD_45153618.jpg/1280px-Computer_Circuit_Board_MOD_45153618.jpg
+2026-12-04 11:48:24,327 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Computer_Circuit_Board_MOD_45153619.jpg/1280px-Computer_Circuit_Board_MOD_45153619.jpg
+2026-12-04 11:48:24,467 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Computer_Circuit_Board_MOD_45153620.jpg/1280px-Computer_Circuit_Board_MOD_45153620.jpg
+2026-12-04 11:48:24,656 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Circuit_Design.jpg/1280px-Circuit_Design.jpg
+2026-12-04 11:48:24,817 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Computer_Circuit_Board_MOD_45153621.jpg/1280px-Computer_Circuit_Board_MOD_45153621.jpg
+2026-12-04 11:48:24,975 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Close-up_of_a_VHS_Player_Circuit_Board_2.jpg/1280px-Close-up_of_a_VHS_Player_Circuit_Board_2.jpg
+2026-12-04 11:48:25,175 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/QuickCharge_trigger_circuit_board.jpg/1280px-QuickCharge_trigger_circuit_board.jpg
+2026-12-04 11:48:25,334 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Green_Printed_Circuit_Board_and_Components.JPG/1280px-Green_Printed_Circuit_Board_and_Components.JPG
+2026-12-04 11:48:25,499 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Glass_Circuit_Board_of_Sharp_EL-805_Calculator_Made_in_1973.jpg/1280px-Glass_Circuit_Board_of_Sharp_EL-805_Calculator_Made_in_1973.jpg
+2026-12-04 11:48:26,744 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Keyboard_circuit_board_of_Texas_Instruments_TI-nspire_cx_CAS_calculator.png/1280px-Keyboard_circuit_board_of_Texas_Instruments_TI-nspire_cx_CAS_calculator.png
+2026-12-04 11:48:26,882 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/IF_Synchro_PHILIPS_color_TV_set_chassis_K12i_-_PCB_and_metallic_shield.jpg/1280px-IF_Synchro_PHILIPS_color_TV_set_chassis_K12i_-_PCB_and_metallic_shield.jpg
+2026-12-04 11:48:27,050 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Circuit_board_1_%284521836541%29.jpg/1280px-Circuit_board_1_%284521836541%29.jpg
+2026-12-04 11:48:27,191 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Keyboard_circuit_board_%28bottom_side%29_of_Texas_Instruments_TI-nspire_cx_CAS_calculator.png/1280px-Keyboard_circuit_board_%28bottom_side%29_of_Texas_Instruments_TI-nspire_cx_CAS_calculator.png
+2026-12-04 11:48:27,332 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Macro_circuit_board.JPG/1280px-Macro_circuit_board.JPG
+2026-12-04 11:48:27,487 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2018_Wn%C4%99trze_amplitunera_Radmor_5102.jpg/1280px-2018_Wn%C4%99trze_amplitunera_Radmor_5102.jpg
+2026-12-04 11:48:27,629 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Back_side_of_Glass_Circuit_Board_in_Sharp_EL-805_Calculator_Made_in_1973.jpg/1280px-Back_side_of_Glass_Circuit_Board_in_Sharp_EL-805_Calculator_Made_in_1973.jpg
+2026-12-04 11:48:27,764 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aviation_Electronics_Technician_3rd_Class_W._Chislett_uses_a_magnifier_as_he_does_detail_work_on_a_printed_circuit_board_in_an_Aircraft_Intermediate_Maintenance_Department_%28AIMD%29_sh_-_DPLA_-_4d65ac64ff5afc03a8057c148ecc6284.jpeg/1280px-thumbnail.jpeg
+2026-12-04 11:48:27,938 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Front_side_of_Glass_Circuit_Board_in_Sharp_EL-805_Calculator_Made_in_1973.jpg/1280px-Front_side_of_Glass_Circuit_Board_in_Sharp_EL-805_Calculator_Made_in_1973.jpg
+2026-12-04 11:48:28,064 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/DOV-1X_-_ams_Datentechnik_C05416-B_on_printed_circuit_board-9787.jpg/1280px-DOV-1X_-_ams_Datentechnik_C05416-B_on_printed_circuit_board-9787.jpg
+2026-12-04 11:48:28,207 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Green_circuit_board_II_%282389301870%29.jpg/1280px-Green_circuit_board_II_%282389301870%29.jpg
+2026-12-04 11:48:28,347 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Green_circuit_board_I_%282389301860%29.jpg/1280px-Green_circuit_board_I_%282389301860%29.jpg
+2026-12-04 11:48:28,487 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Yard_Projector_Circuit_Board.jpg/1280px-Yard_Projector_Circuit_Board.jpg
+2026-12-04 11:48:28,654 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Battery_and_printed_circuit_board_of_a_Hanshow_Nebular_Pro_437Q-N.jpg/1280px-Battery_and_printed_circuit_board_of_a_Hanshow_Nebular_Pro_437Q-N.jpg
+2026-12-04 11:48:28,796 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/A_printed_circuit_board_IMG_1487.JPG/1280px-A_printed_circuit_board_IMG_1487.JPG
+2026-12-04 11:48:29,018 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/VHS_Player_Circuit_Board.jpg/1280px-VHS_Player_Circuit_Board.jpg
+2026-12-04 11:48:29,262 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ibanez_FL9_Flanger_%28circuit_board%29.jpg/1280px-Ibanez_FL9_Flanger_%28circuit_board%29.jpg
+2026-12-04 11:48:29,430 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bell_666_2-transistor_radio_circuit_board.jpg/1280px-Bell_666_2-transistor_radio_circuit_board.jpg
+2026-12-04 11:48:29,570 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Studiologic_MP-117_-_inside_circuit_board_%282017-02-13_20.52.06_by_deepsonic%29.jpg/1280px-Studiologic_MP-117_-_inside_circuit_board_%282017-02-13_20.52.06_by_deepsonic%29.jpg
+2026-12-04 11:48:29,780 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Barrett_BORS_disassembled_main_circuit_board.jpg/1280px-Barrett_BORS_disassembled_main_circuit_board.jpg
+2026-12-04 11:48:29,920 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Amazon_Echo_Dot_%28RS03QR%29_-_LED_and_microphone_board-0548.jpg/1280px-Amazon_Echo_Dot_%28RS03QR%29_-_LED_and_microphone_board-0548.jpg
+2026-12-04 11:48:30,069 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Solar_calculator_-_Chip-on-board_of_printed_circuit_board-1829.jpg/1280px-Solar_calculator_-_Chip-on-board_of_printed_circuit_board-1829.jpg
+2026-12-04 11:48:32,785 INFO query='printed circuit board' page=1 -> 100 results
+2026-12-04 11:48:33,235 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/PCB_design_and_realisation_smt_and_through_hole.png/1280px-PCB_design_and_realisation_smt_and_through_hole.png
+2026-12-04 11:48:34,417 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Seagate_ST225_PCB.jpg/1280px-Seagate_ST225_PCB.jpg
+2026-12-04 11:48:34,547 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Close-up_of_a_VHS_Player_Circuit_Board.jpg/1280px-Close-up_of_a_VHS_Player_Circuit_Board.jpg
+2026-12-04 11:48:34,700 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/A_female_Navy_electronics_maintenance_technician_cleans_a_circuit_board.jpg/1280px-A_female_Navy_electronics_maintenance_technician_cleans_a_circuit_board.jpg
+2026-12-04 11:48:34,823 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Arvin_Eight_Transistor_64R38_Radio_circuit_board.jpg/1280px-Arvin_Eight_Transistor_64R38_Radio_circuit_board.jpg
+2026-12-04 11:48:34,946 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Doro_PhoneEasy_312cs_-_display_board_with_a_chip-on-board-0071.jpg/1280px-Doro_PhoneEasy_312cs_-_display_board_with_a_chip-on-board-0071.jpg
+2026-12-04 11:48:35,126 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Corroded_contact_pads_on_a_HDD_controller_PCB_IMG_2283.JPG/1280px-Corroded_contact_pads_on_a_HDD_controller_PCB_IMG_2283.JPG
+2026-12-04 11:48:35,306 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Technoline_WS-9040-IT_-_printed_circuit_board-3943.jpg/1280px-Technoline_WS-9040-IT_-_printed_circuit_board-3943.jpg
+2026-12-04 11:48:35,454 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Logitech_K750_-_controller_board_Photon_Rev.008-3934.jpg/1280px-Logitech_K750_-_controller_board_Photon_Rev.008-3934.jpg
+2026-12-04 11:48:35,580 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/ZF_SYNC_29504-102.55_65.jpg/1280px-ZF_SYNC_29504-102.55_65.jpg
+2026-12-04 11:48:35,755 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sagem_VS4_-_printed_circuit_board-9822.jpg/1280px-Sagem_VS4_-_printed_circuit_board-9822.jpg
+2026-12-04 11:48:36,931 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Nokia_6233_-_printed_circuit_board-3824.jpg/1280px-Nokia_6233_-_printed_circuit_board-3824.jpg
+2026-12-04 11:48:38,056 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/BT_Hume_Hub_3.0_Type_A_circuit_board.jpg/1280px-BT_Hume_Hub_3.0_Type_A_circuit_board.jpg
+2026-12-04 11:48:38,182 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pimoroni_Board_for_Hub75_with_Raspberry_Pico.jpg/1280px-Pimoroni_Board_for_Hub75_with_Raspberry_Pico.jpg
+2026-12-04 11:48:38,350 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/LG_E455_Optimus_L5_II_Dual_-_bottom_printed_circuit_board-2345.jpg/1280px-LG_E455_Optimus_L5_II_Dual_-_bottom_printed_circuit_board-2345.jpg
+2026-12-04 11:48:38,486 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NB-1_MEMEXT_OBJ8_PCB_01.jpg/1280px-NB-1_MEMEXT_OBJ8_PCB_01.jpg
+2026-12-04 11:48:39,773 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Logitech_M210_-_printed_circuit_board-2423.jpg/1280px-Logitech_M210_-_printed_circuit_board-2423.jpg
+2026-12-04 11:48:39,943 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/White_Printed_Circuit_Board.JPG/1280px-White_Printed_Circuit_Board.JPG
+2026-12-04 11:48:40,100 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nokia_6110_-_board-8036.jpg/1280px-Nokia_6110_-_board-8036.jpg
+2026-12-04 11:48:40,306 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/PCB_mount_connector_2.JPG/1280px-PCB_mount_connector_2.JPG
+2026-12-04 11:48:40,572 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_technician_replaces_a_printed_circuit_board_in_a_display_console_for_an_AN-SPQ-12%28V%29_radar_system_as_another_technician_monitors_an_operational_console._The_two_are_working_at_the_-_DPLA_-_da875656c556ab75cf972bd4951d5809.jpeg/1280px-thumbnail.jpeg
+2026-12-04 11:48:40,751 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/SEG_DVD_430_-_Printed_circuit_board-4275.jpg/1280px-SEG_DVD_430_-_Printed_circuit_board-4275.jpg
+2026-12-04 11:48:40,953 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/PCB_mount_connector_1.JPG/1280px-PCB_mount_connector_1.JPG
+2026-12-04 11:48:41,125 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/ZF_SYNC_29504-102.54_64.jpg/1280px-ZF_SYNC_29504-102.54_64.jpg
+2026-12-04 11:48:41,296 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Astro_AL_3_-_board-4622.jpg/1280px-Astro_AL_3_-_board-4622.jpg
+2026-12-04 11:48:41,461 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Samsung_SGH-D880_-_printed_circuit_board-0929.jpg/1280px-Samsung_SGH-D880_-_printed_circuit_board-0929.jpg
+2026-12-04 11:48:41,624 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Siemens_RC_826_-_Printed_circuit_board-1102.jpg/1280px-Siemens_RC_826_-_Printed_circuit_board-1102.jpg
+2026-12-04 11:48:41,781 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Pioneer_KE-2090SDK_-_printed_circuit_board-3422.jpg/1280px-Pioneer_KE-2090SDK_-_printed_circuit_board-3422.jpg
+2026-12-04 11:48:41,950 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Canyon_CN-WF514_-_printed_circuit_board-3452.jpg/1280px-Canyon_CN-WF514_-_printed_circuit_board-3452.jpg
+2026-12-04 11:48:42,110 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Pioneer_KE-2090SDK_-_printed_circuit_board-3423.jpg/1280px-Pioneer_KE-2090SDK_-_printed_circuit_board-3423.jpg
+2026-12-04 11:48:42,296 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Technoline_WS-9040-IT_-_printed_circuit_board-3944.jpg/1280px-Technoline_WS-9040-IT_-_printed_circuit_board-3944.jpg
+2026-12-04 11:48:42,452 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Samsung_SGH-D880_-_printed_circuit_board-0928.jpg/1280px-Samsung_SGH-D880_-_printed_circuit_board-0928.jpg
+2026-12-04 11:48:42,639 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mini_Star_416_-_board_3_-_HF_board_1-5377.jpg/1280px-Mini_Star_416_-_board_3_-_HF_board_1-5377.jpg
+2026-12-04 11:48:42,797 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/JVC_KD-A22_-_Printed_circuit_board-4298.jpg/1280px-JVC_KD-A22_-_Printed_circuit_board-4298.jpg
+2026-12-04 11:48:42,974 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Medion_MD8910_-_main_printed_circuit_board-8001.jpg/1280px-Medion_MD8910_-_main_printed_circuit_board-8001.jpg
+2026-12-04 11:48:43,180 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Close-up_view_of_a_circuit_board_being_held_near_an_air_conditioning_unit_in_a_contemporary_indoor_environment.jpg/1280px-Close-up_view_of_a_circuit_board_being_held_near_an_air_conditioning_unit_in_a_contemporary_indoor_environment.jpg
+2026-12-04 11:48:43,345 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nokia_6110_-_board-8037.jpg/1280px-Nokia_6110_-_board-8037.jpg
+2026-12-04 11:48:43,503 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nokia_6110_-_board_-_MAD2_5L43H04-8038.jpg/1280px-Nokia_6110_-_board_-_MAD2_5L43H04-8038.jpg
+2026-12-04 11:48:43,652 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/LevelOne_FSW-0508TX_-_printed_circuit_board-4268.jpg/1280px-LevelOne_FSW-0508TX_-_printed_circuit_board-4268.jpg
+2026-12-04 11:48:43,807 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Nokia_1800_-_board-0040.jpg/1280px-Nokia_1800_-_board-0040.jpg
+2026-12-04 11:48:43,971 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Tin_the_inside_face_of_each_circuit_board_to_contact_connector_other_than_DLC_generously_%2817965893464%29.jpg/1280px-Tin_the_inside_face_of_each_circuit_board_to_contact_connector_other_than_DLC_generously_%2817965893464%29.jpg
+2026-12-04 11:48:44,137 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Elta_clock_radio_with_LCD_display_-_main_board_and_display_board-7590.jpg/1280px-Elta_clock_radio_with_LCD_display_-_main_board_and_display_board-7590.jpg
+2026-12-04 11:48:44,302 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Philips_BDP3280-12_-_power_and_display_printed_circuit_board-1758.jpg/1280px-Philips_BDP3280-12_-_power_and_display_printed_circuit_board-1758.jpg
+2026-12-04 11:48:45,370 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nokia_6110_-_board_-_4370319-8041.jpg/1280px-Nokia_6110_-_board_-_4370319-8041.jpg
+2026-12-04 11:48:45,509 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Canon_Digital_IXUS_70_-_printed_circuit_board-5393.jpg/1280px-Canon_Digital_IXUS_70_-_printed_circuit_board-5393.jpg
+2026-12-04 11:48:45,644 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Elta_clock_radio_with_LCD_display_-_main_board_and_display_board-7581.jpg/1280px-Elta_clock_radio_with_LCD_display_-_main_board_and_display_board-7581.jpg
+2026-12-04 11:48:45,781 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Philips_BDP3280-12_-_decoder_printed_circuit_board-1756.jpg/1280px-Philips_BDP3280-12_-_decoder_printed_circuit_board-1756.jpg
+2026-12-04 11:48:45,911 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Medion_MD8910_-_Push_button_printed_circuit_board-7954.jpg/1280px-Medion_MD8910_-_Push_button_printed_circuit_board-7954.jpg
+2026-12-04 11:48:46,063 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nokia_6233_-_printed_circuit_board_with_camera-3823.jpg/1280px-Nokia_6233_-_printed_circuit_board_with_camera-3823.jpg
+2026-12-04 11:48:46,190 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Samsung_GT-S5230_-_sub_printed_circuit_board-9783.jpg/1280px-Samsung_GT-S5230_-_sub_printed_circuit_board-9783.jpg
+2026-12-04 11:48:46,322 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/SONY_Walkman_DD_PCB_IMG_20170131.jpg/1280px-SONY_Walkman_DD_PCB_IMG_20170131.jpg
+2026-12-04 11:48:46,459 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Dendy_Junior_PCB_downside.jpg/1280px-Dendy_Junior_PCB_downside.jpg
+2026-12-04 11:48:46,588 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Samsung_GT-S5230_-_main_printed_circuit_board-8867.jpg/1280px-Samsung_GT-S5230_-_main_printed_circuit_board-8867.jpg
+2026-12-04 11:48:46,739 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Canon_battery_charger_CB2LTE_-_Printed_circuit_board-1462.jpg/1280px-Canon_battery_charger_CB2LTE_-_Printed_circuit_board-1462.jpg
+2026-12-04 11:48:46,884 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mini_Star_416_-_board_3_-_HF_board_2-5378.jpg/1280px-Mini_Star_416_-_board_3_-_HF_board_2-5378.jpg
+2026-12-04 11:48:47,026 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Samsung_GT-S5230_-_main_printed_circuit_board-8868.jpg/1280px-Samsung_GT-S5230_-_main_printed_circuit_board-8868.jpg
+2026-12-04 11:48:47,164 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Samsung_GT-S5230_-_main_printed_circuit_board-9775.jpg/1280px-Samsung_GT-S5230_-_main_printed_circuit_board-9775.jpg
+2026-12-04 11:48:47,301 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Huawei_W1-U00_-_bottom_printed_circuit_board-7756.jpg/1280px-Huawei_W1-U00_-_bottom_printed_circuit_board-7756.jpg
+2026-12-04 11:48:47,451 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Canon_battery_charger_CB2LTE_-_Printed_circuit_board-1461.jpg/1280px-Canon_battery_charger_CB2LTE_-_Printed_circuit_board-1461.jpg
+2026-12-04 11:48:47,595 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nokia_6110_-_board_-_Intel_TE28F800B3T120-8042.jpg/1280px-Nokia_6110_-_board_-_Intel_TE28F800B3T120-8042.jpg
+2026-12-04 11:48:47,731 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Huawei_W1-U00_-_bottom_printed_circuit_board-7755.jpg/1280px-Huawei_W1-U00_-_bottom_printed_circuit_board-7755.jpg
+2026-12-04 11:48:47,881 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nokia_6110_-_board_-_Philips_RFU1A-8040.jpg/1280px-Nokia_6110_-_board_-_Philips_RFU1A-8040.jpg
+2026-12-04 11:48:48,019 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Samsung_GT-S5230_-_main_printed_circuit_board-9776.jpg/1280px-Samsung_GT-S5230_-_main_printed_circuit_board-9776.jpg
+2026-12-04 11:48:48,148 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/LevelOne_FSW-0508TX_-_printed_circuit_board-4267.jpg/1280px-LevelOne_FSW-0508TX_-_printed_circuit_board-4267.jpg
+2026-12-04 11:48:48,276 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/HP_Server_Board_%28Bottom%29.jpg/1280px-HP_Server_Board_%28Bottom%29.jpg
+2026-12-04 11:48:48,400 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dell_Streak_-_board-0666.jpg/1280px-Dell_Streak_-_board-0666.jpg
+2026-12-04 11:48:48,518 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Wiko_Rainbow_4G_-_main_printed_circuit_board-5567.jpg/1280px-Wiko_Rainbow_4G_-_main_printed_circuit_board-5567.jpg
+2026-12-04 11:48:48,658 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Solar_calculator_-_keyboard_side_of_printed_circuit_board-1830.jpg/1280px-Solar_calculator_-_keyboard_side_of_printed_circuit_board-1830.jpg
+2026-12-04 11:48:49,686 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/HP_Mouse_M-U0031-O_-_printed_circuit_board-3253.jpg/1280px-HP_Mouse_M-U0031-O_-_printed_circuit_board-3253.jpg
+2026-12-04 11:48:49,815 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mini_Star_416_-_board_3-9636.jpg/1280px-Mini_Star_416_-_board_3-9636.jpg
+2026-12-04 11:48:49,942 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Mini_Star_416_-_board_3-9640.jpg/1280px-Mini_Star_416_-_board_3-9640.jpg
+2026-12-04 11:48:50,076 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Motorola_XT1068_-_board-9952.jpg/1280px-Motorola_XT1068_-_board-9952.jpg
+2026-12-04 11:48:50,210 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Duo_SMD_LED_Module_on_a_printed_circuit_board._Red-2443.jpg/1280px-Duo_SMD_LED_Module_on_a_printed_circuit_board._Red-2443.jpg
+2026-12-04 11:48:50,376 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Duo_SMD_LED_Module_on_a_printed_circuit_board._Yellow-2441.jpg/1280px-Duo_SMD_LED_Module_on_a_printed_circuit_board._Yellow-2441.jpg
+2026-12-04 11:48:50,510 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Samung_Galaxy_S_III_Mini_Board_Codename_%28freddy2001%29.jpg/1280px-Samung_Galaxy_S_III_Mini_Board_Codename_%28freddy2001%29.jpg
+2026-12-04 11:48:50,641 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Medion_MD_83919_-_board-5432.jpg/1280px-Medion_MD_83919_-_board-5432.jpg
+2026-12-04 11:48:50,772 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Wiko_Rainbow_4G_-_main_printed_circuit_board-5569.jpg/1280px-Wiko_Rainbow_4G_-_main_printed_circuit_board-5569.jpg
+2026-12-04 11:48:50,898 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Canon_Digital_IXUS_70_-_printed_circuit_board-5394.jpg/1280px-Canon_Digital_IXUS_70_-_printed_circuit_board-5394.jpg
+2026-12-04 11:48:51,024 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Siemens_C45_-_board-2165.jpg/1280px-Siemens_C45_-_board-2165.jpg
+2026-12-04 11:48:51,144 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/TomTom_One_%284N00.0121%29_-_printed_circuit_board-1759.jpg/1280px-TomTom_One_%284N00.0121%29_-_printed_circuit_board-1759.jpg
+2026-12-04 11:48:51,280 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kramer_Electronics_PT-572%2B_-_board-9855.jpg/1280px-Kramer_Electronics_PT-572%2B_-_board-9855.jpg
+2026-12-04 11:48:51,422 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TomTom_One_%284N00.0121%29_-_printed_circuit_board-1760.jpg/1280px-TomTom_One_%284N00.0121%29_-_printed_circuit_board-1760.jpg
+2026-12-04 11:48:54,001 INFO query='printed circuit board' page=2 -> 100 results
+2026-12-04 11:48:54,938 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kramer_Electronics_PT-102AN_-_board-9846.jpg/1280px-Kramer_Electronics_PT-102AN_-_board-9846.jpg
+2026-12-04 11:48:55,064 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mini_Star_416_-_tuner_board-9540.jpg/1280px-Mini_Star_416_-_tuner_board-9540.jpg
+2026-12-04 11:48:55,214 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/HP_Mouse_M-U0031-O_-_printed_circuit_board-3260.jpg/1280px-HP_Mouse_M-U0031-O_-_printed_circuit_board-3260.jpg
+2026-12-04 11:48:55,346 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Samung_Galaxy_S_III_Mini_Board_Back_%28freddy2001%29.jpg/1280px-Samung_Galaxy_S_III_Mini_Board_Back_%28freddy2001%29.jpg
+2026-12-04 11:48:55,552 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Blaupunkt_CR-4500_-_main_board-0077.jpg/1280px-Blaupunkt_CR-4500_-_main_board-0077.jpg
+2026-12-04 11:48:55,700 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/HP_Mouse_M-U0031-O_-_printed_circuit_board-3258.jpg/1280px-HP_Mouse_M-U0031-O_-_printed_circuit_board-3258.jpg
+2026-12-04 11:48:55,844 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mini_Star_416_-_board_3-9637.jpg/1280px-Mini_Star_416_-_board_3-9637.jpg
+2026-12-04 11:48:55,975 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/HP_Mouse_M-U0031-O_-_printed_circuit_board-3259.jpg/1280px-HP_Mouse_M-U0031-O_-_printed_circuit_board-3259.jpg
+2026-12-04 11:48:56,103 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ventilation_PCB_from_tanning_bed.JPG/1280px-Ventilation_PCB_from_tanning_bed.JPG
+2026-12-04 11:48:56,232 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/TomTom_One_%284N00.0121%29_-_printed_circuit_board-1761.jpg/1280px-TomTom_One_%284N00.0121%29_-_printed_circuit_board-1761.jpg
+2026-12-04 11:48:56,376 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Samung_Galaxy_S_III_Mini_Board_Front_%28freddy2001%29.jpg/1280px-Samung_Galaxy_S_III_Mini_Board_Front_%28freddy2001%29.jpg
+2026-12-04 11:48:56,498 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Panasonic_RQ-NX60V_-_controller_board-9547.jpg/1280px-Panasonic_RQ-NX60V_-_controller_board-9547.jpg
+2026-12-04 11:48:56,624 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Printed_circuit_board.jpg/1280px-Printed_circuit_board.jpg
+2026-12-04 11:48:56,748 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/IMEC_FUGA18_printed_circuit_board.jpg/1280px-IMEC_FUGA18_printed_circuit_board.jpg
+2026-12-04 11:48:56,876 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mini_Star_416_-_board_2-9536.jpg/1280px-Mini_Star_416_-_board_2-9536.jpg
+2026-12-04 11:48:57,005 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Huawei_E1750_-_board-7609.jpg/1280px-Huawei_E1750_-_board-7609.jpg
+2026-12-04 11:48:57,150 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Medion_MD_83919_-_board-6290.jpg/1280px-Medion_MD_83919_-_board-6290.jpg
+2026-12-04 11:48:57,284 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Motorola_XT1068_-_board-9953.jpg/1280px-Motorola_XT1068_-_board-9953.jpg
+2026-12-04 11:48:57,490 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Huawei_E1750_-_board-7608.jpg/1280px-Huawei_E1750_-_board-7608.jpg
+2026-12-04 11:48:57,610 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mini_Star_416_-_board_3-9635.jpg/1280px-Mini_Star_416_-_board_3-9635.jpg
+2026-12-04 11:48:57,736 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Duo_SMD_LED_Module_on_a_printed_circuit_board._Orange-2442.jpg/1280px-Duo_SMD_LED_Module_on_a_printed_circuit_board._Orange-2442.jpg
+2026-12-04 11:48:57,860 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Panasonic_RQ-NX60V_-_controller_board-9545.jpg/1280px-Panasonic_RQ-NX60V_-_controller_board-9545.jpg
+2026-12-04 11:48:57,986 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Blaupunkt_CR-4500_-_main_board-0076.jpg/1280px-Blaupunkt_CR-4500_-_main_board-0076.jpg
+2026-12-04 11:48:58,125 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Doro_PhoneEasy_312cs_-_main_board-0067.jpg/1280px-Doro_PhoneEasy_312cs_-_main_board-0067.jpg
+2026-12-04 11:48:58,255 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Philips_BDP3280-12_-_power_and_display_printed_circuit_board-3204.jpg/1280px-Philips_BDP3280-12_-_power_and_display_printed_circuit_board-3204.jpg
+2026-12-04 11:48:58,404 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Huawei_E367%2C_O2_Surfstick_Plus_-_printed_circuit_board-8483.jpg/1280px-Huawei_E367%2C_O2_Surfstick_Plus_-_printed_circuit_board-8483.jpg
+2026-12-04 11:48:58,538 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bluetooth_headset_WEP-200_-_printed_circuit_board_with_battery-9691.jpg/1280px-Bluetooth_headset_WEP-200_-_printed_circuit_board_with_battery-9691.jpg
+2026-12-04 11:48:58,660 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kramer_Electronics_PT-572%2B_-_board-9856.jpg/1280px-Kramer_Electronics_PT-572%2B_-_board-9856.jpg
+2026-12-04 11:48:58,789 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mini_Star_416_-_board_3-9639.jpg/1280px-Mini_Star_416_-_board_3-9639.jpg
+2026-12-04 11:48:58,934 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/LG_KE500_-_board_1-3498.jpg/1280px-LG_KE500_-_board_1-3498.jpg
+2026-12-04 11:48:59,076 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kramer_Electronics_SID-X1_-_board-9652.jpg/1280px-Kramer_Electronics_SID-X1_-_board-9652.jpg
+2026-12-04 11:49:00,389 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kramer_Electronics_PT-572%2B_-_board-9854.jpg/1280px-Kramer_Electronics_PT-572%2B_-_board-9854.jpg
+2026-12-04 11:49:00,556 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Skymaster_remote_control_-_board-6672.jpg/1280px-Skymaster_remote_control_-_board-6672.jpg
+2026-12-04 11:49:00,723 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Extron_DMP_128_-_board-0086.jpg/1280px-Extron_DMP_128_-_board-0086.jpg
+2026-12-04 11:49:00,877 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Philips_CD472_-_main_board-8122.jpg/1280px-Philips_CD472_-_main_board-8122.jpg
+2026-12-04 11:49:01,032 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Huawei_E367%2C_O2_Surfstick_Plus_-_printed_circuit_board-8485.jpg/1280px-Huawei_E367%2C_O2_Surfstick_Plus_-_printed_circuit_board-8485.jpg
+2026-12-04 11:49:01,176 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dell_Streak_-_board-0665.jpg/1280px-Dell_Streak_-_board-0665.jpg
+2026-12-04 11:49:01,320 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mini_Star_416_-_board_3-9638.jpg/1280px-Mini_Star_416_-_board_3-9638.jpg
+2026-12-04 11:49:01,455 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Astro_AL_3_-_board-4623.jpg/1280px-Astro_AL_3_-_board-4623.jpg
+2026-12-04 11:49:01,700 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Samsung_SGH-X660_-_printed_circuit_board_-_IC_side-3239.jpg/1280px-Samsung_SGH-X660_-_printed_circuit_board_-_IC_side-3239.jpg
+2026-12-04 11:49:01,874 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Samung_Galaxy_S_III_Mini_Board_Codename_Closeup_%28freddy2001%29.jpg/1280px-Samung_Galaxy_S_III_Mini_Board_Codename_Closeup_%28freddy2001%29.jpg
+2026-12-04 11:49:02,028 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/LG_KE500_-_board_1-3496.jpg/1280px-LG_KE500_-_board_1-3496.jpg
+2026-12-04 11:49:02,193 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nexus_7_%282013%29_-_lower_board-8053.jpg/1280px-Nexus_7_%282013%29_-_lower_board-8053.jpg
+2026-12-04 11:49:02,344 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bluetooth_headset_WEP-200_-_printed_circuit_board_with_battery-9690.jpg/1280px-Bluetooth_headset_WEP-200_-_printed_circuit_board_with_battery-9690.jpg
+2026-12-04 11:49:02,536 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Epson_EB-U04_-_main_board-6824.jpg/1280px-Epson_EB-U04_-_main_board-6824.jpg
+2026-12-04 11:49:02,718 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Microsoft_Serial_Mouse_2.0A_-_printed_circuit_board-8531.jpg/1280px-Microsoft_Serial_Mouse_2.0A_-_printed_circuit_board-8531.jpg
+2026-12-04 11:49:02,864 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kramer_Electronics_PT-102AN_-_board-9847.jpg/1280px-Kramer_Electronics_PT-102AN_-_board-9847.jpg
+2026-12-04 11:49:03,026 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kramer_Electronics_PT-572%2B_-_board-9857.jpg/1280px-Kramer_Electronics_PT-572%2B_-_board-9857.jpg
+2026-12-04 11:49:03,175 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Surecom_EP-805X-R_-_board-9863.jpg/1280px-Surecom_EP-805X-R_-_board-9863.jpg
+2026-12-04 11:49:03,321 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/3COM_Megahertz_3CCFE574BT_-_board-5209.jpg/1280px-3COM_Megahertz_3CCFE574BT_-_board-5209.jpg
+2026-12-04 11:49:03,461 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milled_PCB.JPG/1280px-Milled_PCB.JPG
+2026-12-04 11:49:03,624 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Philips_CD472_-_display_board-8132.jpg/1280px-Philips_CD472_-_display_board-8132.jpg
+2026-12-04 11:49:03,768 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Duo_SMD_LED_Module_on_a_printed_circuit_board._Status_off-2438.jpg/1280px-Duo_SMD_LED_Module_on_a_printed_circuit_board._Status_off-2438.jpg
+2026-12-04 11:49:03,942 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Doro_PhoneEasy_312cs_-_main_board-0066.jpg/1280px-Doro_PhoneEasy_312cs_-_main_board-0066.jpg
+2026-12-04 11:49:04,143 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Siemens_NTBBA_40_183_340-100_-_Printed_circuit_board-1685.jpg/1280px-Siemens_NTBBA_40_183_340-100_-_Printed_circuit_board-1685.jpg
+2026-12-04 11:49:04,284 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Duo_SMD_LED_Module_on_a_printed_circuit_board._Status_off-2440.jpg/1280px-Duo_SMD_LED_Module_on_a_printed_circuit_board._Status_off-2440.jpg
+2026-12-04 11:49:04,574 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Doro_PhoneEasy_312cs_-_display_board-0070.jpg/1280px-Doro_PhoneEasy_312cs_-_display_board-0070.jpg
+2026-12-04 11:49:04,716 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/HP_Mouse_M-U0031-O_-_printed_circuit_board_with_lens-3254.jpg/1280px-HP_Mouse_M-U0031-O_-_printed_circuit_board_with_lens-3254.jpg
+2026-12-04 11:49:04,865 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Surecom_EP-805X-R_-_board-9862.jpg/1280px-Surecom_EP-805X-R_-_board-9862.jpg
+2026-12-04 11:49:05,003 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/LG_KE500_-_board_2-3515.jpg/1280px-LG_KE500_-_board_2-3515.jpg
+2026-12-04 11:49:05,156 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SMD_LED_on_a_router_PCB.jpg/1280px-SMD_LED_on_a_router_PCB.jpg
+2026-12-04 11:49:05,393 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/FRITZ%21Box_7490_-_board-4153.jpg/1280px-FRITZ%21Box_7490_-_board-4153.jpg
+2026-12-04 11:49:05,548 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Epson_EB-U04_-_power_supply_board_1-5429.jpg/1280px-Epson_EB-U04_-_power_supply_board_1-5429.jpg
+2026-12-04 11:49:05,736 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Nexus_7_%282013%29_-_main_board-8056.jpg/1280px-Nexus_7_%282013%29_-_main_board-8056.jpg
+2026-12-04 11:49:05,934 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/LG_KE500_-_board_2-3161.jpg/1280px-LG_KE500_-_board_2-3161.jpg
+2026-12-04 11:49:06,084 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kyocera_FS-C5200DN_-_interface_board-3591.jpg/1280px-Kyocera_FS-C5200DN_-_interface_board-3591.jpg
+2026-12-04 11:49:06,233 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Delta_Electronics_ADP-36BF_-_board-4099.jpg/1280px-Delta_Electronics_ADP-36BF_-_board-4099.jpg
+2026-12-04 11:49:07,406 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Micro-electric_T3000_-_board-0690.jpg/1280px-Micro-electric_T3000_-_board-0690.jpg
+2026-12-04 11:49:07,542 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kyocera_FS-C5200DN_-_controller_board-9017.jpg/1280px-Kyocera_FS-C5200DN_-_controller_board-9017.jpg
+2026-12-04 11:49:07,664 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sony_VPL-HS1_-_control_panel_printed_circuit_board-92401.jpg/1280px-Sony_VPL-HS1_-_control_panel_printed_circuit_board-92401.jpg
+2026-12-04 11:49:07,786 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/HTC_Desire_-_main_board-2.jpg/1280px-HTC_Desire_-_main_board-2.jpg
+2026-12-04 11:49:07,909 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Extron_DMP_128_-_board-8436.jpg/1280px-Extron_DMP_128_-_board-8436.jpg
+2026-12-04 11:49:08,079 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Asus_Zenbook_UX32V_-_IO_board-9618.jpg/1280px-Asus_Zenbook_UX32V_-_IO_board-9618.jpg
+2026-12-04 11:49:08,206 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sony_VPL-HS1_-_control_panel_printed_circuit_board-92402.jpg/1280px-Sony_VPL-HS1_-_control_panel_printed_circuit_board-92402.jpg
+2026-12-04 11:49:08,340 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Beurer_BC-18_-_controller_board._sensor_side-0472.jpg/1280px-Beurer_BC-18_-_controller_board._sensor_side-0472.jpg
+2026-12-04 11:49:08,539 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/IPod_classic_80_GB_%28A1238%2C_YMV%29_-_board-0021.jpg/1280px-IPod_classic_80_GB_%28A1238%2C_YMV%29_-_board-0021.jpg
+2026-12-04 11:49:08,703 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nexus_7_%282013%29_-_lower_board-8052.jpg/1280px-Nexus_7_%282013%29_-_lower_board-8052.jpg
+2026-12-04 11:49:08,836 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/ZTE_K3565-Z_-_board_2-4118.jpg/1280px-ZTE_K3565-Z_-_board_2-4118.jpg
+2026-12-04 11:49:08,958 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/FRITZ%21Box_7490_-_board-4152.jpg/1280px-FRITZ%21Box_7490_-_board-4152.jpg
+2026-12-04 11:49:09,136 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HTC_Desire_-_camera_board-2-2.jpg/1280px-HTC_Desire_-_camera_board-2-2.jpg
+2026-12-04 11:49:09,276 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kyocera_FS-C5200DN_-_sensor_board-4605.jpg/1280px-Kyocera_FS-C5200DN_-_sensor_board-4605.jpg
+2026-12-04 11:49:09,456 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Epson_EB-U04_-_main_board-6811.jpg/1280px-Epson_EB-U04_-_main_board-6811.jpg
+2026-12-04 11:49:09,616 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/HP_Server_Board_%28Top%29.jpg/1280px-HP_Server_Board_%28Top%29.jpg
+2026-12-04 11:49:09,787 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Adafruit_FLORA_Board.jpg/1280px-Adafruit_FLORA_Board.jpg
+2026-12-04 11:49:09,920 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kyocera_FS-C5200DN_-_sensor_board-4606.jpg/1280px-Kyocera_FS-C5200DN_-_sensor_board-4606.jpg
+2026-12-04 11:49:10,170 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ingenico_Healthcare_ORGA_6041_-_board-3482.jpg/1280px-Ingenico_Healthcare_ORGA_6041_-_board-3482.jpg
+2026-12-04 11:49:10,294 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kyocera_FS-C5200DN_-_interface_board-4185.jpg/1280px-Kyocera_FS-C5200DN_-_interface_board-4185.jpg
+2026-12-04 11:49:10,430 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IPod_classic_80_GB_%28A1238%2C_YMV%29_-_board_with_keypad-0019.jpg/1280px-IPod_classic_80_GB_%28A1238%2C_YMV%29_-_board_with_keypad-0019.jpg
+2026-12-04 11:49:10,603 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/ELECTRONIC_CIRCUIT_-_R.E.S._2022_2.jpg/1280px-ELECTRONIC_CIRCUIT_-_R.E.S._2022_2.jpg
+2026-12-04 11:49:10,770 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/PCB_in_a_solution_of_ammonium_sulphate.JPG/1280px-PCB_in_a_solution_of_ammonium_sulphate.JPG
+2026-12-04 11:49:10,894 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Delta_Electronics_ADP-36BF_-_board-4098.jpg/1280px-Delta_Electronics_ADP-36BF_-_board-4098.jpg
+2026-12-04 11:49:11,030 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/ZTE_K3565-Z_-_board_1-4117.jpg/1280px-ZTE_K3565-Z_-_board_1-4117.jpg
+2026-12-04 11:49:11,154 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Intersound_HPI-5500_-_transmitter_printed_circuits_board-93363.jpg/1280px-Intersound_HPI-5500_-_transmitter_printed_circuits_board-93363.jpg
+2026-12-04 11:49:11,310 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/ZTE_K3565-Z_-_board_2-4635.jpg/1280px-ZTE_K3565-Z_-_board_2-4635.jpg
+2026-12-04 11:49:11,638 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/1_GB_SD_card%2C_board-1025.jpg/1280px-1_GB_SD_card%2C_board-1025.jpg
+2026-12-04 11:49:11,804 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/HTC_Desire_-_camera_board-2.jpg/1280px-HTC_Desire_-_camera_board-2.jpg
+2026-12-04 11:49:11,937 WARNING HTTP 429 for https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HP_Mouse_M-U0031-O_-_printed_circuit_board_lens_removed-3255.jpg/1280px-HP_Mouse_M-U0031-O_-_printed_circuit_board_lens_removed-3255.jpg
+2026-12-04 11:49:23,931 INFO resuming with 11 images already in manifest
+2026-12-04 11:49:27,763 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 11:49:30,556 INFO HTTP 429, backing off 100.0s (attempt 1/6)
+2026-12-04 11:50:32,276 INFO [12/170] File:Clatronic KHF 461 - sender, printed circuit board-2321.jpg
+2026-12-04 11:50:34,707 INFO [13/170] File:Printed Circuit Boards in a sheet.jpg
+2026-12-04 11:50:36,730 INFO [14/170] File:DOV-1X - printed circuit board-9784.jpg
+2026-12-04 11:50:38,931 INFO [15/170] File:Tactile switches on a printed circuit board-9705.jpg
+2026-12-04 11:50:40,874 INFO [16/170] File:Back of the main printed circuit board of a Hanshow Nebular Pro 437Q-N.jpg
+2026-12-04 11:50:44,398 INFO [17/170] File:Tactile switches on a printed circuit board-9708.jpg
+2026-12-04 11:50:46,500 INFO [18/170] File:Printed circuit board with 256k memories in DIGITAL Equipments GPX2 mini computer on the component side.jpg
+2026-12-04 11:50:48,567 INFO [19/170] File:Nokia X3-00 - printed circuit board-3885.jpg
+2026-12-04 11:50:50,529 INFO [20/170] File:Arvin Eight Transistor 64R38 Radio printed circuit board.jpg
+2026-12-04 11:50:52,481 INFO [21/170] File:Cross section of printed circuit board (25140841400).jpg
+2026-12-04 11:50:54,104 INFO HTTP 429, backing off 100.0s (attempt 1/6)
+2026-12-04 11:51:54,204 INFO HTTP 429, backing off 100.0s (attempt 2/6)
+2026-12-04 11:52:54,843 INFO [22/170] File:Nokia 101 - printed circuit board-1143.jpg
+2026-12-04 11:52:56,940 INFO [23/170] File:LC-P computer keyboard - IC encapsulated on printed circuit board-3464.jpg
+2026-12-04 11:52:59,184 INFO [24/170] File:Samsung SGH-D900i - main printed circuit board-8855.jpg
+2026-12-04 11:53:01,297 INFO [25/170] File:Nokia X2-02 - printed circuit board-1141.jpg
+2026-12-04 11:53:04,152 INFO [26/170] File:Etched circuit board after cleaning.jpg
+2026-12-04 11:53:06,420 INFO [27/170] File:LC-P computer keyboard - status LEDs on printed circuit board-3463.jpg
+2026-12-04 11:53:08,651 INFO [28/170] File:Nokia 101 - display, keyboard side of printed circuit board-1144.jpg
+2026-12-04 11:53:12,826 INFO [29/170] File:Circuit board, 2, Esbjerg.jpg
+2026-12-04 11:53:15,042 INFO [30/170] File:Battery and printed circuit board of a Hanshow Nebular Pro 154Q-N.jpg
+2026-12-04 11:53:18,049 INFO [31/170] File:Circuit board, 1, Esbjerg.jpg
+2026-12-04 11:53:22,771 INFO HTTP 429, backing off 100.0s (attempt 1/6)
+2026-12-04 11:54:22,907 INFO HTTP 429, backing off 100.0s (attempt 2/6)
+2026-12-04 11:55:24,034 INFO [32/170] File:Main printed circuit board of a troniTAG 2.13 ESL BWR C21ZB.jpg
+2026-12-04 11:55:26,136 INFO [33/170] File:Back of the main printed circuit board of a troniTAG 2.13 ESL BWR C21ZB.jpg
+2026-12-04 11:55:28,325 INFO [34/170] File:Samsung SGH-D900i - main printed circuit board-8856.jpg
+2026-12-04 11:55:30,262 INFO [35/170] File:Electronic circuit board.jpg
+2026-12-04 11:55:34,212 INFO [36/170] File:Circuit board of a Samsung hard disk MP0402H.jpg
+2026-12-04 11:55:36,472 INFO [37/170] File:Circuit Board (260854457).jpeg
+2026-12-04 11:55:38,963 INFO [38/170] File:Circuit board 2.jpg
+2026-12-04 11:55:40,909 INFO [39/170] File:LYAPUNOV-1 circuit board.jpg
+2026-12-04 11:55:42,859 INFO [40/170] File:LH0021CK 1.0 Amp power operational amplifier mounted on a printed circuit board 01.jpg
+2026-12-04 11:55:44,850 INFO [41/170] File:LH0021CK 1.0 Amp power operational amplifier mounted on a printed circuit board 02.jpg
+2026-12-04 11:55:46,502 INFO HTTP 429, backing off 100.0s (attempt 1/6)
+2026-12-04 11:56:48,017 INFO HTTP 429, backing off 100.0s (attempt 2/6)
+2026-12-04 11:57:50,710 INFO [42/170] File:Circuit board (9354056039).jpg
+2026-12-04 11:57:53,879 INFO [43/170] File:LH0021CK 1.0 Amp power operational amplifier mounted on a printed circuit board 03.jpg
+2026-12-04 11:57:56,803 INFO [44/170] File:Circuit-playground-sideview.jpg
+2026-12-04 11:57:59,681 INFO [45/170] File:Printed circuit board of Vaptio Cosmo 2 electronic cigarette.jpg
+2026-12-04 11:58:02,592 INFO [46/170] File:Circuit Board closeup (6901691863).jpg
+2026-12-04 11:58:06,173 INFO [47/170] File:Nikon D70s circuit board.jpg
+2026-12-04 11:58:08,947 INFO [48/170] File:Circuit Board closeup (6901771187).jpg
+2026-12-04 11:58:12,018 INFO [49/170] File:DOV-1X - printed circuit board-9785.jpg
+2026-12-04 11:58:14,777 INFO [50/170] File:Caviar 2340 Hard Drive Circuit Board Side 1.jpg
+2026-12-04 11:58:18,472 INFO [51/170] File:Electrolytic capacitors mounted on a circuit board.jpg
+2026-12-04 11:58:20,314 INFO HTTP 429, backing off 100.0s (attempt 1/6)
+2026-12-04 11:59:20,481 INFO HTTP 429, backing off 100.0s (attempt 2/6)
+2026-12-04 12:00:00,527 INFO resuming with 51 images already in manifest
+2026-12-04 12:00:06,670 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:00:13,644 INFO [52/165] File:Caviar 2340 Hard Drive Circuit Board Side 2.jpg
+2026-12-04 12:00:15,708 INFO [53/165] File:Circuit Board closeup (6901695633).jpg
+2026-12-04 12:00:18,415 INFO [54/165] File:White Printed Circuit Board and Components.JPG
+2026-12-04 12:00:20,382 INFO [55/165] File:Nokia X3-00 - detail of the printed circuit board-3276.jpg
+2026-12-04 12:00:22,418 INFO [56/165] File:Computer Circuit Board MOD 45153618.jpg
+2026-12-04 12:00:24,369 INFO [57/165] File:Computer Circuit Board MOD 45153619.jpg
+2026-12-04 12:00:26,283 INFO [58/165] File:Computer Circuit Board MOD 45153620.jpg
+2026-12-04 12:00:29,194 INFO [59/165] File:Circuit Design.jpg
+2026-12-04 12:00:31,189 INFO [60/165] File:Computer Circuit Board MOD 45153621.jpg
+2026-12-04 12:00:33,114 INFO [61/165] File:Close-up of a VHS Player Circuit Board 2.jpg
+2026-12-04 12:01:07,407 INFO query='printed circuit board' page=1 -> 100 results
+2026-12-04 12:01:13,109 INFO [62/165] File:Arvin Eight Transistor 64R38 Radio circuit board.jpg
+2026-12-04 12:01:15,075 INFO [63/165] File:A female Navy electronics maintenance technician cleans a circuit board.jpg
+2026-12-04 12:01:38,195 INFO [64/165] File:A technician replaces a printed circuit board in a display console for an AN-SPQ-12(V) radar system as another technician monitors an operational console. The two are working at the - DPLA - da875656c556ab75cf972bd4951d5809.jpeg
+2026-12-04 12:02:58,480 INFO query='printed circuit board' page=2 -> 100 results
+2026-12-04 12:04:36,778 INFO [65/165] File:Adafruit FLORA Board.jpg
+2026-12-04 12:04:55,857 INFO [66/165] File:HP Mouse M-U0031-O - printed circuit board lens removed-3255.jpg
+2026-12-04 12:05:01,215 INFO query='printed circuit board' page=3 -> 100 results
+2026-12-04 12:07:19,125 INFO [67/165] File:Board 1 which should be converted to a LAB power supply.jpg
+2026-12-04 12:07:26,107 INFO query='printed circuit board' page=4 -> 100 results
+2026-12-04 12:07:51,424 INFO [68/165] File:Adaptec ACB-4000A SASI card.jpg
+2026-12-04 12:09:34,831 INFO query='PCB components' page=0 -> 100 results
+2026-12-04 12:09:50,488 INFO [69/165] File:CeramicThickFilmHybridPCB.jpg
+2026-12-04 12:09:56,364 INFO [70/165] File:2023 Dysk SSD Patriot P210 1TB wewn\u0105trz.jpg
+2026-12-04 12:10:01,290 INFO [71/165] File:Backplane iei spxe-11s-r10 IMGP2866 smial wp.jpg
+2026-12-04 12:10:10,421 INFO query='PCB components' page=1 -> 100 results
+2026-12-04 12:10:13,045 INFO [72/165] File:Canon Pocketronic Close up View of the Thermal Printer PCB.jpg
+2026-12-04 12:10:23,048 INFO query='PCB components' page=2 -> 100 results
+2026-12-04 12:10:30,367 INFO [73/165] File:Aurora 2ch mixer board arrived (2009-07-28 11.21.30 by c-g.).jpg
+2026-12-04 12:10:36,414 INFO [74/165] File:Bottom of board.JPG
+2026-12-04 12:10:49,100 INFO query='PCB components' page=3 -> 100 results
+2026-12-04 12:11:05,301 INFO [75/165] File:ABC1600 CPU-card.jpg
+2026-12-04 12:11:16,986 INFO resuming with 75 images already in manifest
+2026-12-04 12:11:20,085 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:11:34,055 INFO [76/165] File:Circuit board 1 (4521836541).jpg
+2026-12-04 12:11:37,558 INFO [77/165] File:Back side of Glass Circuit Board in Sharp EL-805 Calculator Made in 1973.jpg
+2026-12-04 12:11:41,138 INFO [78/165] File:Aviation Electronics Technician 3rd Class W. Chislett uses a magnifier as he does detail work on a printed circuit board in an Aircraft Intermediate Maintenance Department (AIMD) sh - DPLA - 4d65ac64ff5afc03a8057c148ecc6284.jpeg
+2026-12-04 12:11:48,459 INFO [79/165] File:Battery and printed circuit board of a Hanshow Nebular Pro 437Q-N.jpg
+2026-12-04 12:11:54,616 INFO [80/165] File:Bell 666 2-transistor radio circuit board.jpg
+2026-12-04 12:11:58,519 INFO [81/165] File:Barrett BORS disassembled main circuit board.jpg
+2026-12-04 12:12:04,376 INFO query='printed circuit board' page=1 -> 100 results
+2026-12-04 12:12:14,684 INFO [82/165] File:BT Hume Hub 3.0 Type A circuit board.jpg
+2026-12-04 12:12:52,389 INFO query='printed circuit board' page=2 -> 100 results
+2026-12-04 12:13:37,152 INFO query='printed circuit board' page=3 -> 100 results
+2026-12-04 12:14:14,341 INFO query='printed circuit board' page=4 -> 100 results
+2026-12-04 12:15:29,648 INFO query='PCB components' page=0 -> 100 results
+2026-12-04 12:15:55,686 INFO query='PCB components' page=1 -> 100 results
+2026-12-04 12:16:30,840 INFO query='PCB components' page=2 -> 100 results
+2026-12-04 12:17:08,045 INFO query='PCB components' page=3 -> 100 results
+2026-12-04 12:17:58,963 INFO query='PCB components' page=4 -> 100 results
+2026-12-04 12:18:13,955 INFO [83/165] File:Apple I (1976) on breadboard - Computer History Museum (2007-11-10 23.13.41 by Carlo Nardone).jpg
+2026-12-04 12:18:34,466 INFO [84/165] File:Broken Sata Adaptor.jpg
+2026-12-04 12:18:53,632 INFO [85/165] File:Radar Horn Receiver PCB.jpg
+2026-12-04 12:19:18,287 INFO query='circuit board electronics' page=0 -> 100 results
+2026-12-04 12:20:11,344 INFO [86/165] File:PCB Prototypes.jpg
+2026-12-04 12:20:18,298 INFO query='circuit board electronics' page=1 -> 100 results
+2026-12-04 12:21:13,130 INFO [87/165] File:Casio J1 Main PCB solder side.jpg
+2026-12-04 12:21:19,669 INFO [88/165] File:Amiga 1000 Mitsumi keyboard PCB markings.jpg
+2026-12-04 12:21:42,308 INFO [89/165] File:Adopter drill chuck for pcb drilling (4) cr.jpg
+2026-12-04 12:21:50,268 INFO query='circuit board electronics' page=2 -> 100 results
+2026-12-04 12:21:59,841 INFO [90/165] File:Blue PCB Decoration in Zhichunli Station (close-up).jpg
+2026-12-04 12:22:20,762 INFO [91/165] File:Canon LE-10 ICs PCB solder side.jpg
+2026-12-04 12:22:40,827 INFO [92/165] File:Canon Pocketronic Master Clock and Timing Circuitry PCB version 1970.jpg
+2026-12-04 12:22:55,153 INFO [93/165] File:Canon Pocketronic Master Clock and Timing Circuitry PCB version 1970 Solder Side.jpg
+2026-12-04 12:23:05,898 INFO query='circuit board electronics' page=3 -> 100 results
+2026-12-04 12:23:53,289 INFO resuming with 93 images already in manifest
+2026-12-04 12:23:56,604 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:24:03,826 INFO [94/165] File:Glass Circuit Board of Sharp EL-805 Calculator Made in 1973.jpg
+2026-12-04 12:24:06,372 INFO [95/165] File:Keyboard circuit board of Texas Instruments TI-nspire cx CAS calculator.png
+2026-12-04 12:24:10,491 INFO [96/165] File:IF Synchro PHILIPS color TV set chassis K12i - PCB and metallic shield.jpg
+2026-12-04 12:24:13,914 INFO [97/165] File:Keyboard circuit board (bottom side) of Texas Instruments TI-nspire cx CAS calculator.png
+2026-12-04 12:24:30,672 INFO query='printed circuit board' page=1 -> 100 results
+2026-12-04 12:25:11,667 INFO query='printed circuit board' page=2 -> 100 results
+2026-12-04 12:25:54,958 INFO query='printed circuit board' page=3 -> 100 results
+2026-12-04 12:26:30,758 INFO query='printed circuit board' page=4 -> 100 results
+2026-12-04 12:27:39,126 INFO query='PCB components' page=0 -> 100 results
+2026-12-04 12:28:00,524 INFO query='PCB components' page=1 -> 100 results
+2026-12-04 12:28:16,110 INFO query='PCB components' page=2 -> 100 results
+2026-12-04 12:28:34,072 INFO query='PCB components' page=3 -> 100 results
+2026-12-04 12:29:04,360 INFO resuming with 97 images already in manifest
+2026-12-04 12:29:09,026 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:29:10,479 INFO [98/165] File:KTH logo on a printed circuit board.jpg
+2026-12-04 12:29:13,000 INFO [99/165] File:Printed Circuit Board.jpg
+2026-12-04 12:29:15,447 INFO [100/165] File:Main printed circuit board of a Hanshow Nebular Pro-Plus 154Q-N.jpg
+2026-12-04 12:29:18,076 INFO HTTP 429, backing off 1.0s (attempt 1/6)
+2026-12-04 12:29:19,301 INFO HTTP 429, backing off 1.0s (attempt 2/6)
+2026-12-04 12:29:21,064 INFO [101/165] File:QuickCharge trigger circuit board.jpg
+2026-12-04 12:29:23,904 INFO [102/165] File:Green Printed Circuit Board and Components.JPG
+2026-12-04 12:29:25,878 INFO [103/165] File:Labyrinthine circuit board lines - Flickr - quapan.jpg
+2026-12-04 12:29:27,843 INFO [104/165] File:Macro circuit board.JPG
+2026-12-04 12:29:30,728 INFO [105/165] File:2018 Wn\u0119trze amplitunera Radmor 5102.jpg
+2026-12-04 12:29:32,640 INFO [106/165] File:Front side of Glass Circuit Board in Sharp EL-805 Calculator Made in 1973.jpg
+2026-12-04 12:29:36,367 INFO [107/165] File:DOV-1X - ams Datentechnik C05416-B on printed circuit board-9787.jpg
+2026-12-04 12:29:38,820 INFO [108/165] File:Green circuit board II (2389301870).jpg
+2026-12-04 12:29:40,804 INFO HTTP 429, backing off 1.0s (attempt 1/6)
+2026-12-04 12:29:42,038 INFO HTTP 429, backing off 600.0s (attempt 2/6)
+2026-12-04 12:30:21,048 INFO resuming with 108 images already in manifest
+2026-12-04 12:30:26,827 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:30:27,999 INFO HTTP 429, backing off 600.0s (attempt 1/6)
+2026-12-04 12:32:28,190 INFO resuming with 108 images already in manifest
+2026-12-04 12:32:32,640 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:32:33,128 INFO HTTP 429 from upload.wikimedia.org - cooling down 600s
+2026-12-04 12:32:33,128 INFO all hosts cooling down - sleeping 600s
+2026-12-04 12:34:01,824 INFO resuming with 108 images already in manifest
+2026-12-04 12:34:06,519 INFO query='printed circuit board' page=0 -> 100 results
+2026-12-04 12:34:06,951 INFO HTTP 429 from upload.wikimedia.org - cooling down 600s
+2026-12-04 12:34:08,681 INFO [109/155] File:Green circuit board I (2389301860).jpg
+2026-12-04 12:34:11,393 INFO [110/155] File:Yard Projector Circuit Board.jpg
+2026-12-04 12:34:14,269 INFO [111/155] File:VHS Player Circuit Board.jpg
+2026-12-04 12:34:16,975 INFO [112/155] File:A printed circuit board IMG 1487.JPG
+2026-12-04 12:34:20,826 INFO [113/155] File:Ibanez FL9 Flanger (circuit board).jpg
+2026-12-04 12:34:23,655 INFO [114/155] File:Studiologic MP-117 - inside circuit board (2017-02-13 20.52.06 by deepsonic).jpg
+2026-12-04 12:34:26,316 INFO [115/155] File:Amazon Echo Dot (RS03QR) - LED and microphone board-0548.jpg
+2026-12-04 12:34:29,381 INFO [116/155] File:Printed circuit board with 256k memories in DIGITAL Equipments GPX2 mini computer on the copper side.jpg
+2026-12-04 12:34:34,905 INFO query='printed circuit board' page=1 -> 100 results
+2026-12-04 12:34:35,385 INFO [117/155] File:Solar calculator - Chip-on-board of printed circuit board-1829.jpg
+2026-12-04 12:34:38,647 INFO [118/155] File:PCB design and realisation smt and through hole.png
+2026-12-04 12:34:44,800 INFO [119/155] File:Seagate ST225 PCB.jpg
+2026-12-04 12:34:47,550 INFO [120/155] File:Close-up of a VHS Player Circuit Board.jpg
+2026-12-04 12:34:49,157 INFO HTTP 429 from thumb.wikimedia.org - cooling down 100s
+2026-12-04 12:34:49,158 INFO every host is cooling down - sleeping 100s
+2026-12-04 12:36:30,814 INFO [121/155] File:Corroded contact pads on a HDD controller PCB IMG 2283.JPG
+2026-12-04 12:36:33,148 INFO [122/155] File:Technoline WS-9040-IT - printed circuit board-3943.jpg
+2026-12-04 12:36:36,007 INFO [123/155] File:Logitech K750 - controller board Photon Rev.008-3934.jpg
+2026-12-04 12:36:38,937 INFO [124/155] File:Sagem VS4 - printed circuit board-9822.jpg
+2026-12-04 12:36:41,891 INFO [125/155] File:Nokia 6233 - printed circuit board-3824.jpg
+2026-12-04 12:36:44,628 INFO [126/155] File:ZF SYNC 29504-102.55 65.jpg
+2026-12-04 12:36:46,986 INFO [127/155] File:Pimoroni Board for Hub75 with Raspberry Pico.jpg
+2026-12-04 12:36:49,735 INFO [128/155] File:LG E455 Optimus L5 II Dual - bottom printed circuit board-2345.jpg
+2026-12-04 12:36:52,498 INFO [129/155] File:NB-1 MEMEXT OBJ8 PCB 01.jpg
+2026-12-04 12:36:54,608 INFO [130/155] File:Logitech M210 - printed circuit board-2423.jpg
+2026-12-04 12:36:56,208 INFO HTTP 429 from thumb.wikimedia.org - cooling down 100s
+2026-12-04 12:36:56,209 INFO every host is cooling down - sleeping 100s
+2026-12-04 12:38:38,515 INFO [131/155] File:Nokia 6110 - board-8036.jpg
+2026-12-04 12:38:41,375 INFO [132/155] File:PCB mount connector 2.JPG
+2026-12-04 12:38:44,147 INFO [133/155] File:SEG DVD 430 - Printed circuit board-4275.jpg
+2026-12-04 12:38:46,469 INFO [134/155] File:PCB mount connector 1.JPG
+2026-12-04 12:38:49,288 INFO [135/155] File:ZF SYNC 29504-102.54 64.jpg
+2026-12-04 12:38:52,028 INFO [136/155] File:Astro AL 3 - board-4622.jpg
+2026-12-04 12:38:54,417 INFO [137/155] File:Samsung SGH-D880 - printed circuit board-0929.jpg
+2026-12-04 12:38:58,539 INFO [138/155] File:Pioneer KE-2090SDK - printed circuit board-3422.jpg
+2026-12-04 12:39:01,128 INFO [139/155] File:Siemens RC 826 - Printed circuit board-1102.jpg
+2026-12-04 12:39:03,901 INFO [140/155] File:Canyon CN-WF514 - printed circuit board-3452.jpg
+2026-12-04 12:39:05,510 INFO HTTP 429 from thumb.wikimedia.org - cooling down 100s
+2026-12-04 12:39:05,510 INFO every host is cooling down - sleeping 100s
+2026-12-04 12:40:47,593 INFO [141/155] File:Technoline WS-9040-IT - printed circuit board-3944.jpg
+2026-12-04 12:40:50,078 INFO [142/155] File:Samsung SGH-D880 - printed circuit board-0928.jpg
+2026-12-04 12:40:52,817 INFO [143/155] File:JVC KD-A22 - Printed circuit board-4298.jpg
+2026-12-04 12:40:55,764 INFO [144/155] File:Medion MD8910 - main printed circuit board-8001.jpg
+2026-12-04 12:40:58,501 INFO [145/155] File:Mini Star 416 - board 3 - HF board 1-5377.jpg
+2026-12-04 12:41:01,238 INFO [146/155] File:Nokia 6110 - board-8037.jpg
+2026-12-04 12:41:03,834 INFO [147/155] File:Close-up view of a circuit board being held near an air conditioning unit in a contemporary indoor environment.jpg
+2026-12-04 12:41:06,607 INFO [148/155] File:Nokia 6110 - board - MAD2 5L43H04-8038.jpg
+2026-12-04 12:41:08,915 INFO [149/155] File:Nokia 1800 - board-0040.jpg
+2026-12-04 12:41:11,715 INFO [150/155] File:LevelOne FSW-0508TX - printed circuit board-4268.jpg
+2026-12-04 12:41:13,326 INFO HTTP 429 from thumb.wikimedia.org - cooling down 100s
+2026-12-04 12:41:13,326 INFO every host is cooling down - sleeping 100s
+2026-12-04 12:42:55,437 INFO [151/155] File:Philips BDP3280-12 - power and display printed circuit board-1758.jpg
+2026-12-04 12:42:57,993 INFO [152/155] File:Tin the inside face of each circuit board to contact connector other than DLC generously (17965893464).jpg
+2026-12-04 12:43:00,774 INFO [153/155] File:Canon Digital IXUS 70 - printed circuit board-5393.jpg
+2026-12-04 12:43:03,502 INFO [154/155] File:Elta clock radio with LCD display - main board and display board-7581.jpg
+2026-12-04 12:43:06,219 INFO [155/155] File:Nokia 6110 - board - 4370319-8041.jpg
+2026-12-04 12:43:07,923 INFO scrape finished: 155 images in D:\augle-ai-pipeline\data\raw\images

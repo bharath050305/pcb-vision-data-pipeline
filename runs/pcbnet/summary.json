@@ -1,0 +1,44 @@
+{
+  "best_epoch": 54,
+  "best_val_loss": 3.5956820845603943,
+  "best_val_mAP50": 0.02998,
+  "epochs_run": 60,
+  "early_stopped": false,
+  "params_millions": 1.996,
+  "device": "cpu",
+  "class_names": [
+    "integrated_circuit",
+    "capacitor",
+    "connector",
+    "resistor"
+  ],
+  "train_images": 124,
+  "val_images": 31,
+  "channel_mean": [
+    0.5069,
+    0.536,
+    0.4559
+  ],
+  "channel_std": [
+    0.3224,
+    0.2869,
+    0.3044
+  ],
+  "config": {
+    "coco": "D:\\augle-ai-pipeline\\data\\annotations\\pcb_coco.json",
+    "images": "D:\\augle-ai-pipeline\\data\\raw\\images",
+    "run_name": "pcbnet",
+    "epochs": 60,
+    "batch_size": 8,
+    "img_size": 320,
+    "lr": 0.002,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3,
+    "grad_clip": 10.0,
+    "patience": 12,
+    "val_frac": 0.2,
+    "seed": 42,
+    "num_workers": 0,
+    "log_images": 4
+  }
+}

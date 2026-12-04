@@ -1,0 +1,30 @@
+2026-12-04 13:54:36,720 INFO loading Qwen/Qwen2.5-1.5B-Instruct in bfloat16
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|##########| 338/338 [00:00<00:00, 7189.57it/s]
+2026-12-04 13:54:41,599 INFO Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 7127.64it/s]
+2026-12-04 13:54:41,866 INFO Loading faiss with AVX2 support.
+2026-12-04 13:54:41,867 INFO Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-12-04 13:54:41,867 INFO Loading faiss.
+2026-12-04 13:54:41,907 INFO Successfully loaded faiss.
+2026-12-04 13:54:41,935 INFO loaded vector store with 208 chunks
+2026-12-04 13:54:41,936 INFO QUESTION: Are there suspiciously small bounding boxes that could be annotation noise? Give the count and the worst offenders.
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|##########| 1/1 [00:00<00:00, 17.38it/s]
+2026-12-04 13:56:03,525 INFO tool call -> find_small_boxes({"max_relative_area": 0.01, "min_side_px": 10})
+2026-12-04 13:58:38,130 INFO ANSWER (236.2s): Suspiciously small bounding boxes have been identified as potential annotation noise. Here are the details:
+
+- **Total number of suspiciously small boxes**: 74
+- **Percentage of total annotations flagged**: 15.42%
+- **Distribution by category**:
+  - Connectors: 29
+  - Capacitors: 40
+  - Integrated circuits: 4
+  - Resistors: 1
+
+The worst offenders include:
+- Image: pcb_0022.jpg, Category: connector, Bounding Box: [647.1, 182.4, 45.2, 39.8]
+- Image: pcb_0062.jpg, Category: connector, Bounding Box: [328.8, 826.4, 93.0, 67.2]
+
+These boxes exhibit high scores but relatively large relative areas compared to their actual dimensions. Further investigation into these anomalies would be beneficial.
+2026-12-04 13:58:38,130 INFO QUESTION: Is the dataset class-balanced? Which class is under-represented and by how much?
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|##########| 1/1 [00:00<00:00, 110.81it/s]

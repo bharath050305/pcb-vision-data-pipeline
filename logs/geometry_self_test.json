@@ -1,0 +1,5 @@
+{
+  "max_box_err_px": 1.142,
+  "mean_mask_iou": 0.9871,
+  "n_scored": 200
+}

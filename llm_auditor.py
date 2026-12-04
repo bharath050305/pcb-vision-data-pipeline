@@ -51,8 +51,8 @@ DEMO_QUERIES = (
     "Give the count and the worst offenders.",
     "Is the dataset class-balanced? Which class is under-represented and by how much?",
     "How did training go? Did the model overfit, and which epoch gave the best checkpoint?",
-    "What does a typical capacitor annotation look like in terms of box area, and are there "
-    "other annotation problems such as duplicates or low-confidence labels?",
+    "Are there annotation problems such as near-duplicate boxes, out-of-bounds boxes or "
+    "low-confidence pseudo-labels? How many?",
 )
 
 
@@ -549,11 +549,19 @@ SYSTEM_PROMPT = """You are a data-quality auditor for a computer-vision dataset 
 circuit boards stored in COCO JSON format, and for the training log of a detector trained on it.
 Rules:
 1. For any count, area, ratio, imbalance, duplicate or training-metric question, call the \
-appropriate tool - never estimate numbers yourself.
+appropriate tool - never estimate numbers yourself. Tool guide:
+   - small / tiny / noisy boxes -> find_small_boxes
+   - class balance / imbalance / class counts -> class_balance
+   - box areas / sizes for a class -> compute_box_area_stats
+   - duplicates, low-confidence or invalid labels -> find_annotation_anomalies
+   - training, loss, overfitting, best epoch -> training_metrics_summary
 2. Use the retrieved context chunks to ground and enrich the answer, citing chunk ids in \
 square brackets, e.g. [image:pcb_0003.jpg#0].
 3. After the tool results arrive, answer in at most 8 short sentences or bullets, quote the \
 key numbers from the tool output, and end with one concrete recommendation."""
+
+VERIFY_NUDGE = ("Before answering, call the most relevant audit tool to verify the numbers, "
+                "then answer using its output.")
 
 
 @dataclass
@@ -567,9 +575,12 @@ class AuditAnswer:
 
 class DataAuditor:
     def __init__(self, store: VectorStore, tools: AuditTools, llm, top_k: int = 4,
-                 max_steps: int = 4, max_tool_chars: int = 2000):
+                 max_steps: int = 4, max_tool_chars: int = 2000, verify_first: bool = True):
         self.store, self.tools, self.llm = store, tools, llm
         self.top_k, self.max_steps, self.max_tool_chars = top_k, max_steps, max_tool_chars
+        # guardrail: a small model sometimes answers from retrieved text alone;
+        # if it does so before using any tool, ask it once to verify with a tool.
+        self.verify_first = verify_first
 
     def ask(self, question: str) -> AuditAnswer:
         t0 = time.time()
@@ -579,10 +590,20 @@ class DataAuditor:
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": f"Retrieved context:\n{context}\n\nQuestion: {question}"},
         ]
-        trace, answer = [], ""
+        trace, answer, nudges = [], "", 0
         for step in range(self.max_steps):
             reply = self.llm.chat(messages, self.tools.schemas())
             if not reply["tool_calls"]:
+                executed = any(t["tool"] != "(guardrail)" for t in trace)
+                if self.verify_first and not executed and nudges < 2:
+                    # also catches "pseudo tool calls" written as plain text
+                    nudges += 1
+                    LOGGER.info("answered without a tool - asking the model to verify")
+                    trace.append({"step": step, "tool": "(guardrail)",
+                                  "arguments": {}, "result_preview": VERIFY_NUDGE})
+                    messages.append({"role": "assistant", "content": reply["content"]})
+                    messages.append({"role": "user", "content": VERIFY_NUDGE})
+                    continue
                 answer = reply["content"]
                 break
             messages.append({"role": "assistant", "content": reply["content"] or None,
@@ -613,6 +634,10 @@ def render_markdown(answers: list[AuditAnswer], backend: str) -> str:
         if a.tool_calls:
             parts.append("**Tool calls:**\n")
             for t in a.tool_calls:
+                if t["tool"] == "(guardrail)":
+                    parts.append("- *guardrail: the model answered without a tool and was "
+                                 "asked to verify with one*")
+                    continue
                 parts.append(f"- `{t['tool']}({json.dumps(t['arguments'])})` -> "
                              f"`{t['result_preview'][:300]}...`")
             parts.append("")

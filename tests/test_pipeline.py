@@ -173,6 +173,38 @@ def test_audit_tools():
     assert "error" in tools.call("class_balance", json.dumps({"bogus": 1}))
 
 
+class _ScriptedLLM:
+    """Fake backend: answers without a tool, then calls one, then answers."""
+
+    def __init__(self):
+        self.calls = 0
+
+    def chat(self, messages, tools):
+        self.calls += 1
+        if self.calls == 1:
+            return {"role": "assistant", "content": "Looks balanced.", "tool_calls": []}
+        if self.calls == 2:
+            return {"role": "assistant", "content": "", "tool_calls": [{
+                "id": "c1", "type": "function",
+                "function": {"name": "class_balance", "arguments": "{}"}}]}
+        assert messages[-1]["role"] == "tool" and "resistor" in messages[-1]["content"]
+        return {"role": "assistant", "content": "resistor is under-represented",
+                "tool_calls": []}
+
+
+class _NoStore:
+    def search(self, query, k):
+        return []
+
+
+def test_agent_loop_guardrail_forces_tool_use():
+    from llm_auditor import DataAuditor
+    auditor = DataAuditor(_NoStore(), AuditTools(make_coco(), [], {}), _ScriptedLLM())
+    ans = auditor.ask("Is the dataset balanced?")
+    assert [t["tool"] for t in ans.tool_calls] == ["(guardrail)", "class_balance"]
+    assert "resistor" in ans.answer
+
+
 def test_chunker_repeats_header_and_respects_size():
     text = "HEADER line\n" + "\n".join(f"row {i} " + "x" * 50 for i in range(40))
     chunks = chunk_document("doc", text, max_chars=300)
