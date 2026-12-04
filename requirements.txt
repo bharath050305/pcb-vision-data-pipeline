@@ -1,0 +1,35 @@
+# Python 3.13.9 - every dependency pinned to the exact version the pipeline was run with.
+# CPU wheels of torch/torchvision were used; for CUDA install the matching
+# build from https://download.pytorch.org/whl/ with the same versions.
+
+# Phase 1 - collection, zero-shot annotation, COCO validation
+playwright==1.63.0
+opencv-python-headless==5.0.0.93
+numpy==2.4.4
+jsonschema==4.25.1
+pillow==12.3.0
+
+# Foundation models (Grounding DINO, SAM, Qwen2.5, MiniLM)
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.14.1
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface_hub==1.6.0
+hf-xet==1.3.2
+
+# Phase 2 - training and tracking
+tensorboard==2.22.0
+matplotlib==3.11.2
+scipy==1.18.0
+
+# Phase 3 - RAG auditor
+sentence-transformers==5.6.1
+scikit-learn==1.5.2
+faiss-cpu==1.15.0
+openai==2.26.0
+psutil==7.1.3
+tqdm==4.67.3
+
+# Tests
+pytest==9.0.1
